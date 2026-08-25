@@ -1,0 +1,14 @@
+{
+    "tasks": [
+        {
+            "name": "exam is",
+            "due": "2026-09-01",
+            "status": "pending"
+        },
+        {
+            "name": "C++ exam",
+            "due": "2026-09-01",
+            "status": "pending"
+        }
+    ]
+}
